@@ -39,7 +39,7 @@ To check a download on a Mac, run `shasum -a 256` followed by the file name in T
 
 ## Screenshots
 
-<img src="screenshots/01-store-at-night.jpg" alt="Night Shift: store at night" width="49%"> <img src="screenshots/02-checkout-counter.jpg" alt="Night Shift: checkout counter" width="49%"> <img src="screenshots/03-cctv-figure.jpg" alt="Night Shift: cctv figure" width="49%"> <img src="screenshots/04-power-cut-flashlight-hud.jpg" alt="Night Shift: power cut flashlight hud" width="49%"> <img src="screenshots/05-serving-customer-hud.jpg" alt="Night Shift: serving customer hud" width="49%">
+<img src="screenshots/01-store-at-night.jpg" alt="Night Shift: store at night" width="49%"> <img src="screenshots/02-checkout-counter.jpg" alt="Night Shift: checkout counter" width="49%"> <img src="screenshots/03-cctv-figure.jpg" alt="Night Shift: cctv figure" width="49%"> <img src="screenshots/04-power-cut-flashlight-hud.jpg" alt="Night Shift: power cut flashlight hud" width="49%"> <img src="screenshots/05-serving-customer-hud.jpg" alt="Night Shift: serving customer hud" width="49%"> <img src="screenshots/06-snack-aisle-and-counter.jpg" alt="Night Shift: snack aisle and counter" width="49%">
 
 <img src="screenshots/night-shift-gameplay-1.gif" alt="Night Shift gameplay clip 1" width="49%"> <img src="screenshots/night-shift-gameplay-2.gif" alt="Night Shift gameplay clip 2" width="49%">
 
