@@ -1,6 +1,6 @@
 <p align="center"><a href="https://nightshiftgame.vercel.app"><img src=".github/banner.jpg" alt="Night Shift: A first-person psychological horror game. Work seven night shifts alone at a gas-station store." width="100%"></a></p>
 
-<p align="center"><b>A free desktop game for Windows and macOS by <a href="https://boseitgames.vercel.app">Boseit Games</a>.</b> It is not a browser game.</p>
+<p align="center"><b>A free desktop game for Windows and macOS by <a href="https://boseitstudio.vercel.app">Boseit Studio</a>.</b> It is not a browser game.</p>
 <p align="center"><a href="https://nightshiftgame.vercel.app"><b>Website</b></a> · <a href="https://nightshiftgame.vercel.app/download"><b>Download</b></a> · <a href="https://boseit.itch.io/night-shift"><b>itch.io</b></a> · <a href="https://www.youtube.com/watch?v=raUlHeD5dM8"><b>Trailer</b></a> · <a href="https://github.com/boseit-dev/boseit-builds/releases?q=night-shift"><b>All releases</b></a></p>
 
 > [!NOTE]
@@ -45,7 +45,7 @@ To check a download on a Mac, run `shasum -a 256` followed by the file name in T
 
 **Content warning:** contains graphic violence, blood and disturbing imagery. Not suitable for children.
 
-**Night Shift** is a free downloadable desktop game for Windows and macOS by Boseit Games. It is not a browser game. It is a single-player, first-person psychological horror game.
+**Night Shift** is a free downloadable desktop game for Windows and macOS by Boseit Studio. It is not a browser game. It is a single-player, first-person psychological horror game.
 
 You work the 11 PM to 6 AM shift alone at ALL-NITE MART #217, a gas-station store on Route 9. Serve the customers, do your jobs and watch the cameras. It starts out as a normal shift. Then it isn't. The story runs across seven nights and has six endings.
 
@@ -132,7 +132,7 @@ The game checks for a new version when it starts. On a Mac it downloads and inst
 
 ### Where are my saves?
 
-On a Mac: ~/Library/Application Support/Boseit Games/Night Shift/saves. On Windows: %APPDATA%\Boseit Games\Night Shift\saves. If you are signed in, they are in the cloud too. Deleting the game does not delete them.
+On a Mac: ~/Library/Application Support/Boseit Studio/Night Shift/saves. On Windows: %APPDATA%\Boseit Studio\Night Shift\saves. If you are signed in, they are in the cloud too. Deleting the game does not delete them.
 
 ## Free Boseit account
 
@@ -140,11 +140,11 @@ The game works fully offline. A free Boseit account adds cloud saves for your st
 
 ## Support and bug reports
 
-In the game, use the main menu, the pause menu or Settings → Report a bug. This attaches your game version. You can also use the [Night Shift support page](https://nightshiftgame.vercel.app/support) or the [Boseit Games support page](https://boseitgames.vercel.app/support). To delete your Boseit account, see [account deletion](https://nightshiftgame.vercel.app/account-deletion).
+In the game, use the main menu, the pause menu or Settings → Report a bug. This attaches your game version. You can also use the [Night Shift support page](https://nightshiftgame.vercel.app/support) or the [Boseit Studio support page](https://boseitstudio.vercel.app/support). To delete your Boseit account, see [account deletion](https://nightshiftgame.vercel.app/account-deletion).
 
 ## Credits and licences
 
-Night Shift is made by Boseit Games (Aarush). Third-party items, from the [software page](https://nightshiftgame.vercel.app/software):
+Night Shift is made by Boseit Studio (Aarush). Third-party items, from the [software page](https://nightshiftgame.vercel.app/software):
 - Sound effects by Kenney (kenney.nl), CC0.
 - Character voices: Kokoro-82M by hexgrad, kokoro-js and Transformers.js (all Apache 2.0), running on ONNX Runtime (MIT). The voices are synthetic, not recordings of real people.
 - Fonts: Oswald and VT323 (SIL Open Font License), Special Elite (Apache 2.0).
@@ -177,4 +177,4 @@ Please report security problems privately, as described in the [security policy]
 
 ---
 
-Night Shift © Boseit Games. All rights reserved. Screenshots and clips are from the real game.
+Night Shift © Boseit Studio. All rights reserved. Screenshots and clips are from the real game.
