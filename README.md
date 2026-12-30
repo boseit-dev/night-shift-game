@@ -1,7 +1,7 @@
 <p align="center"><a href="https://nightshiftgame.vercel.app"><img src=".github/banner.jpg" alt="Night Shift: A first-person psychological horror game. Work seven night shifts alone at a gas-station store." width="100%"></a></p>
 
 <p align="center"><b>A free desktop game for Windows and macOS by <a href="https://boseitgames.vercel.app">Boseit Games</a>.</b> It is not a browser game.</p>
-<p align="center"><a href="https://nightshiftgame.vercel.app"><b>Website</b></a> · <a href="https://nightshiftgame.vercel.app/download"><b>Download</b></a> · <a href="https://boseit.itch.io/night-shift"><b>itch.io</b></a> · <a href="https://www.youtube.com/watch?v=3zZekfPKW8A"><b>Trailer</b></a> · <a href="https://github.com/boseit-dev/boseit-builds/releases?q=night-shift"><b>All releases</b></a></p>
+<p align="center"><a href="https://nightshiftgame.vercel.app"><b>Website</b></a> · <a href="https://nightshiftgame.vercel.app/download"><b>Download</b></a> · <a href="https://boseit.itch.io/night-shift"><b>itch.io</b></a> · <a href="https://www.youtube.com/watch?v=raUlHeD5dM8"><b>Trailer</b></a> · <a href="https://github.com/boseit-dev/boseit-builds/releases?q=night-shift"><b>All releases</b></a></p>
 
 > [!NOTE]
 > This is the public showcase for Night Shift. The game is free to play but it is not open source: the source code is private, and this repository holds no game code. Downloads come from [boseit-builds](https://github.com/boseit-dev/boseit-builds).
@@ -35,7 +35,7 @@ To check a download on a Mac, run `shasum -a 256` followed by the file name in T
 
 ## Trailer
 
-<a href="https://www.youtube.com/watch?v=3zZekfPKW8A"><img src="https://img.youtube.com/vi/3zZekfPKW8A/maxresdefault.jpg" alt="Night Shift official trailer on YouTube" width="100%"></a>
+<a href="https://www.youtube.com/watch?v=raUlHeD5dM8"><img src="https://img.youtube.com/vi/raUlHeD5dM8/maxresdefault.jpg" alt="Night Shift official trailer on YouTube" width="100%"></a>
 
 ## Screenshots
 
