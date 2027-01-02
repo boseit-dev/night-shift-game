@@ -66,7 +66,7 @@ Night Shift is single player only.
 
 ## Platforms and system requirements
 - **Windows:** Windows 10 or 11, 64-bit (x64), with a WebGL 2 capable GPU and up-to-date drivers.
-- **macOS:** macOS 12 Monterey or later, on Apple silicon or Intel (separate downloads).
+- **macOS:** macOS 13 Ventura or later, on Apple silicon or Intel (separate downloads).
 - **Storage:** about 450 MB for the game, plus room for the download while you unzip it.
 - **Internet:** not needed to play. It is used for signing in, cloud saves, updates and bug reports.
 - Linux and phones aren't supported.
